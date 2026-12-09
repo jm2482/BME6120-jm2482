@@ -1,0 +1,7 @@
+contrast,cohort,AUC,n,PDAC_n,control_n
+PDAC vs Benign,CEDAR 10-fold CV,0.8192708333333333,68,20,48
+PDAC vs Benign,BCC external validation,0.7184265010351967,44,21,23
+PDAC vs Non-Cancer,CEDAR 10-fold CV,0.8138211382113821,143,20,123
+PDAC vs Non-Cancer,BCC external validation,0.6695906432748537,78,21,57
+PDAC vs All,CEDAR 10-fold CV,0.8281954887218045,153,20,133
+PDAC vs All,BCC external validation,0.6370656370656369,95,21,74

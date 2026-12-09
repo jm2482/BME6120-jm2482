@@ -26,3 +26,21 @@ itself: you cannot push to it.
 
 Draft. The dev container was test-built on Nov 16, 2026, and all four agent CLIs installed.
 `requirements.txt` was added on Nov 18 and test-installed on Python 3.12. Still to add: R.
+
+## Moore et al. PDAC analysis
+
+The report analysis is collected in [`PDAC_analysis.ipynb`](PDAC_analysis.ipynb). It runs the
+29-gene classifier recreation and the IPMN and pooled PDAC-stage differential-expression
+analyses, then displays their tables and figures. The analysis scripts are in
+[`Moore_cfRNA_inputs/`](Moore_cfRNA_inputs/) and [`PDAC_stage_expression/`](PDAC_stage_expression/).
+
+From a Codespace opened at the repository root, open `PDAC_analysis.ipynb` and choose **Run All**.
+The first analysis cell downloads the raw counts, normalized counts, and metadata using
+[`download_moore_inputs.py`](download_moore_inputs.py). It stores data in a sibling
+`Moore_cfRNA_inputs` directory, outside Git. To download inputs manually, run
+`python3 download_moore_inputs.py` from the repository root. To use a different existing input
+directory, set `MOORE_INPUTS` before starting Jupyter.
+
+The notebook requires the packages pinned in `requirements.txt`; the Codespaces configuration
+installs the Jupyter extension and `ipykernel`. Do not add downloaded count matrices or metadata
+to the repository.

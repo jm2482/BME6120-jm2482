@@ -1,0 +1,8 @@
+# Downloaded source repository and cfRNA input data. The notebook fetches these
+# into a sibling directory so they do not become part of the submitted repo.
+/2024_ngolab_cfRNA/
+/Moore_cfRNA_inputs/Rlib/
+/Moore_cfRNA_inputs/pdac_genecount.csv.gz
+/Moore_cfRNA_inputs/normalized_pdac_genecount.csv.gz
+/Moore_cfRNA_inputs/pdac_meta.csv
+/Moore_cfRNA_inputs/pdac_meta.csv.gz

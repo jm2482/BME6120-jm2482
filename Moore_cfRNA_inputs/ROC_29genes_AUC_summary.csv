@@ -1,0 +1,7 @@
+cohort,comparison,n,PDAC_n,AUC
+CEDAR 10-fold cross-validation,PDAC vs Benign,68,20,0.9442708333333333
+CEDAR 10-fold cross-validation,PDAC vs Non-Cancer,143,20,0.9599593495934959
+CEDAR 10-fold cross-validation,PDAC vs All,153,20,0.9652255639097744
+BCC independent validation,PDAC vs Benign,44,21,0.9316770186335404
+BCC independent validation,PDAC vs Non-Cancer,78,21,0.9323308270676691
+BCC independent validation,PDAC vs All,95,21,0.8861003861003861
